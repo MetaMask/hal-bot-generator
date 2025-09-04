@@ -9,7 +9,7 @@
     "yearnTrackWithdraw": "node src/dapps/yearn/trackWithdraw/index.js > ./logs/yearnTrackWithdraw.txt"
   },
   "dependencies": {
-    "axios": "^0.21.0",
+    "axios": "^0.30.0",
     "bignumber.js": "^9.0.1",
     "chalk": "^4.1.0",
     "cheerio": "^1.0.0-rc.3",
